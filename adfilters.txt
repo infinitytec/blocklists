@@ -46,6 +46,9 @@ www.accuweather.com##.glacier-ad
 ! acidcow.com
 acidcow.com##center
 
+! acpjournals.org
+www.acpjournals.org###BodyContent_Header_ucAdvertisingBlocks_advertisingBlocksLeaderboard
+
 ! acronymfinder.com
 www.acronymfinder.com###xs1
 www.acronymfinder.com###xs3
@@ -1537,6 +1540,9 @@ www.npr.org##.has-refresh-enabled.ad-backstage.ad-config
 ! office365itpros.com
 office365itpros.com###media_image-5
 
+! okcfox.com
+okcfox.com##.DisplayAd_Block300___PAUZ
+
 ! notthebee.com
 notthebee.com###Notthebee_Player_Mobile > .brid
 
@@ -1703,6 +1709,9 @@ qawithexperts.com##.ezoic-ad1
 qawithexperts.com##.ezoic-adpicker-ad
 qawithexperts.com##.toast-info.toast
 qawithexperts.com##div.m-t-20:nth-of-type(4)
+
+! quickandeasylighting.com
+quickandeasylighting.com##.orange-banner-ad
 
 ! raillynews.com
 raillynews.com###custom_html-172 > .custom-html-widget.textwidget
@@ -1905,6 +1914,7 @@ community.spiceworks.com##.slot-1-wrapper
 
 ! statesman.com
 www.statesman.com##div.gnt_xmst__mb.gnt_xmst
+www.statesman.com##.x100.pb16.bg-gray100.sy16.pt16
 
 ! stayathomemum.com.au 
 www.stayathomemum.com.au##.post-content-ad
@@ -2066,6 +2076,12 @@ www.the-sun.com##.advert-wrapper
 ! theaaronloy.com
 www.theaaronloy.com###custom_html-2
 www.theaaronloy.com###custom_html-3
+
+! thebanner.com
+www.thebanner.com##.article-body__ad__text--understitial.article-body__ad__text
+www.thebanner.com##.article-body__inline-ad
+www.thebanner.com##.article-body__understitial-ad > div.article-body__ad__text
+www.thebanner.com##.article-body__understitial-ad__wrapper
 
 ! theburningofrome.com
 www.theburningofrome.com##.banlink
@@ -2371,12 +2387,13 @@ wcfcourier.com##.ad-col
 wcfcourier.com##.item-ad
 
 ! weather.com
-weather.com###MW_Position2
-weather.com##.._-_-components-src-molecule-ArticleBody-ArticleBody--paragraphAd--12NuK
-weather.com##.VideoPlaylist--nativeAd--1N7F4
-weather.com##.VideoPlaylist--nativeAd--39te9
-weather.com##.VideoPlaylist--nativeAd--3x_vs
 weather.com##._-_-components-src-atom-BaseAd-BaseAd--card--2G19u
+weather.com##.._-_-components-src-molecule-ArticleBody-ArticleBody--paragraphAd--12NuK
+weather.com##.my-2.min-h-\[50px\].items-center.justify-center.w-full.flex
+weather.com##.VideoPlaylist--nativeAd--1N7F4
+weather.com##.VideoPlaylist--nativeAd--3x_vs
+weather.com##.VideoPlaylist--nativeAd--39te9
+weather.com###MW_Position2
 weather.com##div:nth-of-type(2) > ._-_-components-src-molecule-ArticleBody-ArticleBody--paragraphAd--12NuK > ._-_-components-src-atom-BaseAd-BaseAd--card--2G19u.articleAdWrapper
 weather.com##div:nth-of-type(3) > ._-_-components-src-molecule-ArticleBody-ArticleBody--paragraphAd--12NuK > ._-_-components-src-atom-BaseAd-BaseAd--card--2G19u.articleAdWrapper
 
